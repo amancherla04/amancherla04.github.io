@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gowri Amancherla · Product Portfolio</title>
+<meta name="description" content="Aspiring product manager. Projects: Store Pulse, an Oura product case study, and an e-commerce funnel analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1220);--ink:light-dark(#0f1a2e,#e9eef7);--soft:light-dark(#4f5b6e,#a3b0c4);
+--navy:light-dark(#1f3864,#8fb0e8);--line:light-dark(#dbe1ea,#24324a);--card:light-dark(#f5f7fb,#121b2d);--tag:light-dark(#e6edf8,#1b2842)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,18px)}
+header{padding:clamp(40px,8vw,88px) 0 clamp(28px,5vw,48px);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.02;margin:0 0 14px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.lead{font-size:clamp(18px,2.2vw,22px);max-width:40ch;margin:0 0 22px;text-wrap:pretty}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:600}
+.btn.fill{background:var(--navy);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:44px 0 18px}
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.proj:last-of-type{border-bottom:0}
+.proj h3{font-size:clamp(22px,2.8vw,28px);line-height:1.15;margin:0 0 8px}
+.proj p{margin:0 0 12px;color:var(--soft)}
+.proj ul{margin:0 0 14px;padding-left:20px}.proj li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{background:var(--tag);padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;margin:0}
+.pl{display:flex;flex-wrap:wrap;gap:6px 16px}.pl a{color:var(--navy);font-weight:600}
+.shot{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}
+.shot img{display:block;width:100%;height:auto}
+.phone{display:grid;place-items:center;aspect-ratio:4/3;background:linear-gradient(160deg,#141a26,#0b0f17);color:#e8ecf3;text-align:center;padding:24px}
+.phone b{display:block;font-size:22px;margin-bottom:6px}.phone span{color:#9aa7bd;font-size:15px}
+footer{padding:36px 0 56px;color:var(--soft);font-size:15px;border-top:1px solid var(--line);margin-top:24px}
+footer a{color:var(--navy)}
+@media(max-width:780px){.proj{grid-template-columns:minmax(0,1fr)}.proj .shot{order:-1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Gowri Amancherla</h1>
+  <p class="lead">Aspiring product manager. I find the problem in the data, decide what to build, and ship it.</p>
+  <div class="links">
+    <a class="btn fill" href="Gowri_Amancherla_Resume.pdf">Resume (PDF)</a>
+    <a class="btn" href="mailto:amancherla04@gmail.com">Email me</a>
+    <a class="btn" href="https://github.com/amancherla04">GitHub</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <h2>Projects</h2>
+
+  <article class="proj">
+    <div>
+      <h3>Store Pulse</h3>
+      <p>A free weekly check-up for small Shopify stores. Upload the orders export and get a trend, best sellers, slipping products and 3 things to focus on.</p>
+      <ul>
+        <li>Problem grounded in merchant posts on Shopify's community forum</li>
+        <li>Tested with 4 people; reworked every suggestion to show the numbers behind it and a next step</li>
+        <li>Added a this-week-vs-last-week view a tester asked for</li>
+      </ul>
+      <ul class="tags"><li>Product scoping</li><li>User testing</li><li>Built with AI</li></ul>
+      <div class="pl">
+        <a href="https://amancherla04.github.io/store-pulse/">Try it live</a>
+        <a href="https://docs.google.com/document/d/1xqimc-zoX6uKDkuhDTC14taNRDTRqQe1Ee0IdJkJDhI/edit">Case study</a>
+        <a href="https://github.com/amancherla04/store-pulse">Code</a>
+      </div>
+    </div>
+    <a class="shot" href="https://amancherla04.github.io/store-pulse/"><img src="img/store-pulse.jpg" alt="Store Pulse dashboard: revenue headline, weekly revenue chart and vitals" width="800" height="537"></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Oura: Calendar-Aware Readiness</h3>
+      <p>A product case study on why Oura's readiness score rarely changes what people do, and a feature that fits suggestions into your actual calendar.</p>
+      <ul>
+        <li>Evidence from App Store reviews, Oura's own Advisor data and a competitor review</li>
+        <li>Clickable 4-screen prototype in Figma</li>
+        <li>Success metrics, guardrails, phased rollout and A/B test plan</li>
+      </ul>
+      <ul class="tags"><li>Product strategy</li><li>Prototyping</li><li>Metrics</li></ul>
+      <div class="pl">
+        <a href="https://claude.ai/artifact/83nAawja4QMX5LcBpLT25p">Case study</a>
+        <a href="https://www.figma.com/design/pxV8YEDxYnQDbr2yP56kBq">Figma prototype</a>
+      </div>
+    </div>
+    <a class="shot" href="https://www.figma.com/design/pxV8YEDxYnQDbr2yP56kBq"><div class="phone"><div><b>Clickable prototype</b><span>4 screens · open in Figma</span></div></div></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>E-commerce Funnel Analysis</h3>
+      <p>Purchases fell 75% while traffic stayed flat. I used SQL and Python on 90,400 visitor journeys to find out why.</p>
+      <ul>
+        <li>Traced the drop to two breaks: mobile search use fell from 80% to 20%, and desktop search-to-payment fell from 16% to 4%</li>
+        <li>Recommended fixes and step-level conversion alerts</li>
+      </ul>
+      <ul class="tags"><li>SQL</li><li>Python</li><li>Analysis</li></ul>
+      <div class="pl">
+        <a href="https://github.com/amancherla04/ecommerce-funnel-analysis">Code and write-up</a>
+      </div>
+    </div>
+    <a class="shot" href="https://github.com/amancherla04/ecommerce-funnel-analysis"><img src="img/funnel.png" alt="Chart: mobile visitors going from home to search dropped from about 80% to 20% in March while desktop stayed near 50%" width="1280" height="672" loading="lazy"></a>
+  </article>
+</main>
+
+<footer><div class="wrap">
+  Based in Aldie, VA · open to New York, Chicago, Columbus, Cleveland and Washington DC · <a href="mailto:amancherla04@gmail.com">amancherla04@gmail.com</a>
+</div></footer>
+</body>
+</html>
